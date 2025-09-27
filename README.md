@@ -1,4 +1,4 @@
-# Linea Besu Node Kurulum Rehberi (MetaMask RPC)
+# Linea Besu Node Kurulum Rehberi  (MetaMask RPC)
 
 Bu rehberde, Ubuntu sunucusu üzerinde **Linea ağı için Besu node** kurulumunu adım adım anlatıyorum.
 Kurulum sonrası kendi RPC’nizi MetaMask’e ekleyebilir ve dilediğiniz gibi kullanabilirsiniz.
